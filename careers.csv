@@ -1,0 +1,49 @@
+﻿career_id,career_name,sector,subjects,hobbies,strengths,work_style
+C001,Data analyst,Technologie et données,Mathématiques;Informatique;Sciences,Analyse de données;Résolution de problèmes;Visualisation,Logique;Précision;Curiosité,Analytique;Structuré;Autonome
+C002,Développeur logiciel,Technologie et informatique,Informatique;Mathématiques;Sciences,Programmation;Création numérique;Résolution de problèmes,Logique;Patience;Créativité,Autonome;Technique;Structuré
+C003,Ingénieur en intelligence artificielle,Technologie et données,Mathématiques;Informatique;Sciences,Programmation;Recherche;Analyse,Logique;Curiosité;Persévérance,Analytique;Recherche;Technique
+C004,Psychologue,Santé et accompagnement,Sciences humaines;SVT;Philosophie,Écoute;Aide aux personnes;Lecture,Empathie;Patience;Communication,Relationnel;Écoute;Autonome
+C005,Psychologue scolaire,Éducation et accompagnement,Sciences humaines;SVT;Philosophie,Aide aux personnes;Éducation;Écoute,Empathie;Patience;Pédagogie,Relationnel;Éducation;Écoute
+C006,Enseignant,Éducation,Langues;Sciences;Mathématiques;Sciences humaines,Enseignement;Lecture;Communication,Pédagogie;Patience;Organisation,Relationnel;Structuré;Éducation
+C007,Médecin,Santé,SVT;Sciences;Chimie,Santé;Recherche;Aide aux personnes,Empathie;Rigueur;Résistance au stress,Relationnel;Technique;Responsable
+C008,Infirmier,Santé,SVT;Sciences,Santé;Aide aux personnes;Bénévolat,Empathie;Patience;Réactivité,Relationnel;Pratique;Responsable
+C009,Pharmacien,Santé,Chimie;SVT;Sciences,Santé;Sciences;Conseil,Rigueur;Précision;Communication,Technique;Relationnel;Structuré
+C010,Vétérinaire,Santé animale,SVT;Sciences,Animaux;Nature;Soins,Empathie;Patience;Observation,Pratique;Relationnel;Nature
+C011,Architecte,Architecture et création,Mathématiques;Arts plastiques;Sciences,Dessin;Design;Photographie,Créativité;Précision;Visualisation,Créatif;Autonome;Technique
+C012,Designer graphique,Arts et communication,Arts plastiques;Langues,Dessin;Photographie;Création numérique,Créativité;Sens esthétique;Communication,Créatif;Autonome;Flexible
+C013,Photographe,Arts et communication,Arts plastiques;Sciences;Langues,Photographie;Voyage;Nature,Créativité;Observation;Sens esthétique,Créatif;Autonome;Flexible
+C014,Journaliste,Médias et communication,Langues;Sciences humaines,Écriture;Lecture;Actualité;Photographie,Curiosité;Communication;Esprit critique,Relationnel;Flexible;Créatif
+C015,Community manager,Marketing et communication,Langues;Économie;Informatique,Réseaux sociaux;Écriture;Photographie,Créativité;Communication;Organisation,Créatif;Relationnel;Flexible
+C016,Responsable marketing,Marketing et commerce,Économie;Mathématiques;Langues,Marketing;Communication;Analyse,Créativité;Persuasion;Analyse,Relationnel;Stratégique;Flexible
+C017,Entrepreneur,Gestion et entrepreneuriat,Économie;Mathématiques;Langues,Business;Innovation;Voyage,Initiative;Leadership;Adaptabilité,Autonome;Dynamique;Stratégique
+C018,Comptable,Finance et gestion,Mathématiques;Économie,Chiffres;Organisation;Analyse,Précision;Rigueur;Organisation,Structuré;Analytique;Autonome
+C019,Analyste financier,Finance et gestion,Mathématiques;Économie,Finance;Analyse;Lecture,Logique;Précision;Esprit critique,Analytique;Structuré;Technique
+C020,Avocat,Droit et société,Sciences humaines;Langues;Philosophie,Lecture;Débat;Écriture,Argumentation;Communication;Rigueur,Relationnel;Analytique;Structuré
+C021,Diplomate,Relations internationales,Langues;Sciences humaines;Histoire,Langues;Voyage;Lecture,Communication;Adaptabilité;Écoute,Relationnel;Flexible;International
+C022,Traducteur,Langues et communication,Langues;Littérature,Lecture;Écriture;Langues,Précision;Concentration;Curiosité,Autonome;Flexible;Structuré
+C023,Designer d'intérieur,Architecture et création,Arts plastiques;Mathématiques,Décoration;Dessin;Photographie,Créativité;Sens esthétique;Organisation,Créatif;Autonome;Technique
+C024,Urbaniste,Architecture et société,Géographie;Mathématiques;Sciences humaines,Nature;Voyage;Dessin,Analyse;Vision globale;Communication,Stratégique;Collectif;Technique
+C025,Ingénieur environnement,Environnement et sciences,SVT;Sciences;Mathématiques,Nature;Recherche;Voyage,Analyse;Responsabilité;Curiosité,Terrain;Recherche;Technique
+C026,Biologiste,Sciences et recherche,SVT;Chimie;Sciences,Recherche;Nature;Lecture,Curiosité;Précision;Patience,Recherche;Analytique;Autonome
+C027,Chimiste,Sciences et recherche,Chimie;Mathématiques;Sciences,Recherche;Expériences;Lecture,Rigueur;Curiosité;Précision,Recherche;Technique;Structuré
+C028,Ingénieur mécanique,Ingénierie,Mathématiques;Sciences;Physique,Technologie;Bricolage;Création,Logique;Précision;Résolution de problèmes,Technique;Pratique;Structuré
+C029,Chef de projet,Gestion et organisation,Économie;Informatique;Langues,Organisation;Communication;Voyage,Leadership;Organisation;Adaptabilité,Collectif;Stratégique;Dynamique
+C030,Ressources humaines,Gestion et accompagnement,Sciences humaines;Économie;Langues,Aide aux personnes;Communication;Lecture,Écoute;Empathie;Organisation,Relationnel;Collectif;Structuré
+C031,Coach sportif,Sport et bien-être,SVT;Sciences,Sport;Fitness;Enseignement,Motivation;Communication;Discipline,Dynamique;Relationnel;Pratique
+C032,Nutritionniste,Santé et bien-être,SVT;Chimie;Sciences,Santé;Cuisine;Lecture,Écoute;Rigueur;Pédagogie,Relationnel;Analytique;Autonome
+C033,Chef cuisinier,Hôtellerie et gastronomie,Sciences;Mathématiques,Cuisine;Création;Voyage,Créativité;Organisation;Résistance au stress,Pratique;Dynamique;Collectif
+C034,Guide touristique,Tourisme et culture,Langues;Histoire;Géographie,Voyage;Nature;Photographie,Communication;Adaptabilité;Énergie,Relationnel;Mobile;Flexible
+C035,Éducateur spécialisé,Social et accompagnement,Sciences humaines;SVT,Aide aux personnes;Bénévolat;Lecture,Empathie;Patience;Écoute,Relationnel;Terrain;Responsable
+C036,Sociologue,Sciences humaines et recherche,Sciences humaines;Philosophie;Histoire,Lecture;Recherche;Écriture,Esprit critique;Curiosité;Analyse,Recherche;Analytique;Autonome
+C037,Historien,Culture et recherche,Histoire;Langues;Sciences humaines,Lecture;Recherche;Voyage,Curiosité;Patience;Esprit critique,Recherche;Autonome;Structuré
+C038,Game designer,Jeux et création numérique,Informatique;Arts plastiques;Mathématiques,Jeux vidéo;Dessin;Création numérique,Créativité;Logique;Collaboration,Créatif;Technique;Collectif
+C039,Développeur web,Technologie et informatique,Informatique;Mathématiques;Arts plastiques,Programmation;Création numérique;Design,Logique;Créativité;Patience,Technique;Autonome;Flexible
+C040,Spécialiste cybersécurité,Technologie et sécurité,Informatique;Mathématiques;Sciences,Technologie;Recherche;Résolution de problèmes,Vigilance;Logique;Rigueur,Analytique;Technique;Responsable
+C041,Ingénieur agronome,Agriculture et environnement,SVT;Chimie;Sciences,Nature;Jardinage;Recherche,Observation;Analyse;Responsabilité,Terrain;Technique;Nature
+C042,Économiste,Économie et recherche,Mathématiques;Économie;Sciences humaines,Lecture;Analyse;Actualité,Esprit critique;Logique;Curiosité,Analytique;Recherche;Structuré
+C043,Illustrateur,Arts et création,Arts plastiques;Langues,Dessin;Lecture;Création,Créativité;Patience;Sens esthétique,Créatif;Autonome;Flexible
+C044,Réalisateur audiovisuel,Médias et création,Arts plastiques;Langues,Cinéma;Photographie;Musique,Créativité;Leadership;Communication,Créatif;Collectif;Flexible
+C045,Assistant de direction,Administration et gestion,Langues;Informatique;Économie,Organisation;Communication;Lecture,Organisation;Discrétion;Précision,Structuré;Relationnel;Autonome
+C046,Conseiller d'orientation,Éducation et accompagnement,Sciences humaines;Langues;Philosophie,Aide aux personnes;Écoute;Lecture,Empathie;Communication;Analyse,Relationnel;Écoute;Éducation
+C047,Spécialiste UX/UI,Technologie et design,Informatique;Arts plastiques;Sciences humaines,Design;Technologie;Photographie,Empathie;Créativité;Analyse,Créatif;Analytique;Collectif
+C048,Enquêteur scientifique,Sciences et recherche,Sciences;SVT;Chimie;Mathématiques,Recherche;Lecture;Résolution de problèmes,Curiosité;Rigueur;Observation,Recherche;Analytique;Autonome
